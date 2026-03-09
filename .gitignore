@@ -41,6 +41,14 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Build outputs
+dist/
+build/
+
+# Task runner caches
+.turbo/
+.cache/
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
@@ -137,3 +145,13 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# OS and editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Project-specific temp outputs
+base64_img.txt
+db_out*.txt

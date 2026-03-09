@@ -1,0 +1,135 @@
+export const PROMPT_TEMPLATES = {
+    quickPrompts: [
+        { id: 'luxury', label: '✨ Luxury', text: 'luxury commercial jewellery photography, premium lighting, rich materials, elevated catalogue feel' },
+        { id: 'minimalist', label: '🪁 Minimal', text: 'clean minimal studio scene, soft controlled lighting, elegant negative space' },
+        { id: 'industrial', label: '🧱 Industrial', text: 'refined industrial backdrop, subtle concrete and brushed metal mood, premium editorial styling' },
+        { id: 'vibrant', label: '🎨 Pop Art', text: 'vibrant premium color direction, polished fashion campaign energy, still realistic and luxury' },
+        { id: 'warm', label: '🌞 Cozy', text: 'warm natural-light environment, soft highlights, welcoming premium lifestyle mood' },
+    ],
+
+    stylePresets: [
+        {
+            id: 'luxury',
+            icon: '💎',
+            label: 'Luxury Studio',
+            image: '/choose-style-images/Luxury%20Studio.png',
+            prompt: [
+                'Ultra-photorealistic luxury jewellery studio campaign image.',
+                'The uploaded jewellery must remain the exact same design with identical stone layout, link structure, width, metal tone, proportions, and craftsmanship.',
+                'The jewellery is the sharpest subject in the frame with individually resolved stones, crisp prongs, clean metal edges, realistic reflections, and premium micro-contrast.',
+                'Dark rich luxury studio background with elegant falloff, controlled moody lighting, premium catalogue composition, and no visual clutter.',
+                'No redesign, no soft focus, no blur on the jewellery, no extra jewellery, no text, no watermark, no UI.',
+            ].join(' '),
+        },
+        {
+            id: 'lifestyle',
+            icon: '🌿',
+            label: 'Lifestyle',
+            image: '/choose-style-images/Lifestyle.png',
+            prompt: [
+                'Ultra-photorealistic luxury jewellery campaign image.',
+                'An elegant Indian female model wears the exact uploaded jewellery on the clearly visible wrist or body placement appropriate for the product.',
+                'Preserve the exact jewellery design: same diamond layout, same stone count, same width, same metal color, same proportions, and same craftsmanship.',
+                'Camera focus priority is the jewellery first and the model second.',
+                'The jewellery must be tack-sharp with individually resolved stones, crisp metal reflections, and clean edges.',
+                'Natural golden-hour garden or premium outdoor background with soft bokeh only in the background.',
+                'Natural skin texture, realistic fingers, no waxy skin, no blur, no extra jewellery, no text, no watermark.',
+            ].join(' '),
+        },
+        {
+            id: 'macro',
+            icon: '🔬',
+            label: 'Macro Detail',
+            image: '/choose-style-images/Macro%20Detail.png',
+            prompt: [
+                'Ultra-photorealistic macro jewellery photography of the exact uploaded piece.',
+                'Extreme close-up showcasing gemstone facets, prongs, surface finish, and craftsmanship without changing the original design.',
+                'Entire visible jewellery area must remain sharp, with crisp facet separation, accurate sparkle, precise reflections, and clean metal texture.',
+                'Premium neutral studio background with zero distractions.',
+                'No redesign, no haze, no blur, no text, no watermark, no UI.',
+            ].join(' '),
+        },
+        {
+            id: 'ecom',
+            icon: '🛍️',
+            label: 'E-Commerce',
+            image: '/choose-style-images/E-commerce.webp',
+            prompt: [
+                'Ultra-photorealistic premium e-commerce product image of the exact uploaded jewellery.',
+                'Preserve exact geometry, stone count, spacing, width, proportions, and metal tone.',
+                'The jewellery is centered and occupies roughly 70 to 80 percent of the frame.',
+                'Seamless premium light-grey studio background with soft natural shadow below the product.',
+                'Entire jewellery piece must be perfectly sharp from edge to edge with individually visible stones, crisp metal reflections, and no blown highlights.',
+                'No props, no box, no extra jewellery, no blur, no text, no watermark.',
+            ].join(' '),
+        },
+        {
+            id: 'minimal',
+            icon: '🎁',
+            label: 'Premium Box',
+            image: '/choose-style-images/Premium%20Box.png',
+            prompt: [
+                'Ultra-photorealistic luxury jewellery presentation shot.',
+                'The exact uploaded jewellery is placed inside an open premium dark cherry wood jewellery box with a soft grey velvet interior.',
+                'Preserve exact jewellery design, scale, proportions, stone layout, and metal tone.',
+                'The jewellery must remain the sharpest subject in the image with clear diamond facets and crisp metal edges.',
+                'Warm spotlight from above, elegant softly blurred beige or brown curtain background, premium commercial catalogue styling.',
+                'No redesign, no extra jewellery, no blur on the jewellery, no text, no watermark.',
+            ].join(' '),
+        },
+        {
+            id: 'finger-photography',
+            icon: '💅',
+            label: 'Finger Photography',
+            image: '/choose-style-images/Finger Photography.png',
+            prompt: [
+                'Ultra-photorealistic premium jewellery photography.',
+                'A female hand with manicured fingers in a soft natural light environment delicately holds the exact uploaded jewellery between her thumb and index finger against a beautiful blurred background.',
+                'Preserve the exact jewellery design, stone layout, proportions, and craftsmanship.',
+                'The jewellery must be tack-sharp while the background has a smooth cinematic bokeh effect.',
+                'No redesign, no extra jewellery, no distortion on the hands, no text, no watermark.',
+            ].join(' '),
+        },
+    ],
+
+    enhancements: [
+        { id: 'cinematic', label: 'Cinematic', text: 'with controlled cinematic lighting, sculpted highlights, and premium shadow separation' },
+        { id: 'ultra-hd', label: 'Ultra-HD', text: 'with highly resolved details, clean edges, sharp stones, and premium micro-contrast' },
+        { id: 'vibrant', label: 'Vibrant', text: 'with tasteful high-end color richness while staying realistic and luxury' },
+        { id: 'bokeh', label: 'Bokeh', text: 'with background-only professional bokeh while keeping the jewellery itself crisp' },
+        { id: 'minimal', label: 'Minimal', text: 'with clean minimal composition and distraction-free negative space' },
+    ],
+
+    assetTemplates: [
+        {
+            id: 'main-model',
+            label: 'Model Hero',
+            type: 'Main',
+            prompt: 'High-end commercial jewellery fashion photography. {{modelInstruction}} showcasing the exact uploaded product prominently. Preserve the exact design and keep the jewellery tack-sharp. {{moodPrompt}}. {{enhancementPrompts}}. {{colorPrompt}}',
+        },
+        {
+            id: 'main-product',
+            label: 'Hero Listing',
+            type: 'Main',
+            prompt: 'Pure premium product isolation of the exact uploaded jewellery. Seamless neutral background. Ultra-sharp stones and metal edges. No redesign. {{enhancementPrompts}}. {{colorPrompt}}',
+        },
+        {
+            id: 'lifestyle',
+            label: 'Lifestyle Narrative',
+            type: 'Lifestyle',
+            prompt: '{{stagingPrompt}} Preserve the exact uploaded jewellery design and geometry as seen in the product photo. Keep the jewellery sharper than everything else in frame. {{moodPrompt}}. {{modelInstruction}} {{enhancementPrompts}}. {{colorPrompt}}',
+        },
+        {
+            id: 'detail',
+            label: 'Detail Focus',
+            type: 'Detail',
+            prompt: 'Extreme macro shot of the exact uploaded jewellery material and craftsmanship. Preserve true geometry and stone placement. {{moodPrompt}}. {{enhancementPrompts}}.',
+        },
+        {
+            id: 'packaging',
+            label: 'Packaging',
+            type: 'Packaging',
+            prompt: 'The exact uploaded jewellery with premium packaging presentation. Preserve original design, scale, and sharp detail. {{moodPrompt}}. {{enhancementPrompts}}. {{colorPrompt}}',
+        },
+    ],
+};
